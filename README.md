@@ -1,3 +1,3 @@
 # LeanMalliavinCalculus
 
-Formalising Malliavin calculus in Lean 4.
+Formalising the Malliavin calculus in Lean 4.
