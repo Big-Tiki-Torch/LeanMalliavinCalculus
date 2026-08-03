@@ -5,15 +5,8 @@ Formalize the closability of the Malliavin derivative in Lean 4.
 
 Plan
 
-✓ Basics
-    □ Isonormal Gaussian processes
-    □ Cylindrical functionals
-    □ Malliavin derivative
+1. Basic Objects: Isonormal Gaussian processes, Cylindrical functionals, Malliavin derivative
 
-□ Theorem
-    □ Closability of the Malliavin derivative
+2. Theorem: Closability of the Malliavin derivative
 
-□ Next Steps
-    □ Wiener chaos
-    □ Ornstein–Uhlenbeck operator
-    □ Clark–Ocone formula
+3. Next Steps: Wiener chaos, Ornstein–Uhlenbeck operator, Clark–Ocone formula
