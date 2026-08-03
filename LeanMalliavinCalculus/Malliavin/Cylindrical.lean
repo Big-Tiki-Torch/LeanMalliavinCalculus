@@ -15,7 +15,7 @@ structure SmoothCylindricalData
     [NormedAddCommGroup H]
     [InnerProductSpace ℝ H]
     extends CylindricalData H where
-  smooth : ContDiff ℝ ⊤ function
+  smooth : ContDiff ℝ (⊤ : ℕ∞) function
 
 namespace CylindricalData
 
